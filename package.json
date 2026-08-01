@@ -1,0 +1,25 @@
+{
+  "name": "eventside-refonte",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Eventside — refonte 3D / parallaxe (mockup client)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:standalone": "SINGLE_FILE=1 vite build",
+    "preview": "vite preview",
+    "fetch:images": "node scripts/fetch-site-images.mjs"
+  },
+  "dependencies": {
+    "hls.js": "^1.6.16",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.2",
+    "vite": "^7.1.5",
+    "vite-plugin-singlefile": "^2.3.3"
+  }
+}
